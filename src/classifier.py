@@ -8,6 +8,7 @@ class Classifier(ABC):
     def fit(self, X, y):
         return
     
+    # returns predicted probability
     @abstractmethod
     def predict_proba(self, X):
         return
